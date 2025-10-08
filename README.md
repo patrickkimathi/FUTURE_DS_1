@@ -1,3 +1,7 @@
+<img width="1289" height="745" alt="image" src="https://github.com/user-attachments/assets/950770fe-3485-4fef-94b7-ffc635c1b399" />
+<img width="1317" height="758" alt="image" src="https://github.com/user-attachments/assets/88328a0a-ec6a-48e1-8793-69574b082387" />
+
+
 📊 Superstore Sales Dashboard — Power BI Project
 🔍 Overview
 
